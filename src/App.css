@@ -1,0 +1,65 @@
+.heading{
+   text-align: center;
+   font-size:30px;
+ 
+}
+
+.des{
+  text-align: center;
+  font-size: 25px;
+  font-weight: 500;
+  color: rgb(10, 46, 34);
+}
+.container{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.box{
+  width: 650px;
+  height: 220px;
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  outline: none;
+  resize: none;
+}
+
+/* Clear button center */
+.btn{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.btn button{
+  padding: 10px 35px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  background-color: rgb(213, 213, 213);
+}
+
+/* Character & Word buttons */
+.counter{
+  width: 700px;
+  margin: 20px auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+#character,
+#word{
+  padding: 10px 30px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  background-color: rgb(42, 42, 128);
+  color: white;
+}
